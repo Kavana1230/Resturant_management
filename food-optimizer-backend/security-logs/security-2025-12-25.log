@@ -1,0 +1,14 @@
+{"timestamp":"2025-12-25T06:49:01.310Z","event":"SERVER_SHUTDOWN","details":{"reason":"SIGINT","timestamp":"2025-12-25T06:49:01.301Z"},"severity":"LOW"}
+{"timestamp":"2025-12-25T06:50:22.106Z","event":"SERVER_SHUTDOWN","details":{"reason":"SIGINT","timestamp":"2025-12-25T06:50:22.105Z"},"severity":"LOW"}
+{"timestamp":"2025-12-25T11:07:38.895Z","event":"SERVER_SHUTDOWN","details":{"reason":"SIGINT","timestamp":"2025-12-25T11:07:38.890Z"},"severity":"LOW"}
+{"timestamp":"2025-12-25T11:23:12.158Z","event":"SERVER_SHUTDOWN","details":{"reason":"SIGINT","timestamp":"2025-12-25T11:23:12.158Z"},"severity":"LOW"}
+{"timestamp":"2025-12-25T15:59:58.192Z","event":"SERVER_SHUTDOWN","details":{"reason":"SIGINT","timestamp":"2025-12-25T15:59:58.191Z"},"severity":"LOW"}
+{"timestamp":"2025-12-25T16:28:14.703Z","event":"SERVER_SHUTDOWN","details":{"reason":"SIGINT","timestamp":"2025-12-25T16:28:14.703Z"},"severity":"LOW"}
+{"timestamp":"2025-12-25T17:10:27.417Z","event":"SERVER_SHUTDOWN","details":{"reason":"SIGINT","timestamp":"2025-12-25T17:10:27.417Z"},"severity":"LOW"}
+{"timestamp":"2025-12-25T17:11:41.775Z","event":"SERVER_SHUTDOWN","details":{"reason":"SIGINT","timestamp":"2025-12-25T17:11:41.775Z"},"severity":"LOW"}
+{"timestamp":"2025-12-25T18:16:16.401Z","event":"SERVER_SHUTDOWN","details":{"reason":"SIGINT","timestamp":"2025-12-25T18:16:16.400Z"},"severity":"LOW"}
+{"timestamp":"2025-12-25T18:30:38.240Z","event":"SERVER_SHUTDOWN","details":{"reason":"SIGINT","timestamp":"2025-12-25T18:30:38.239Z"},"severity":"LOW"}
+{"timestamp":"2025-12-25T19:05:13.966Z","event":"SERVER_SHUTDOWN","details":{"reason":"SIGINT","timestamp":"2025-12-25T19:05:13.966Z"},"severity":"LOW"}
+{"timestamp":"2025-12-25T19:25:56.572Z","event":"SERVER_SHUTDOWN","details":{"reason":"SIGINT","timestamp":"2025-12-25T19:25:56.572Z"},"severity":"LOW"}
+{"timestamp":"2025-12-25T19:34:13.482Z","event":"SERVER_SHUTDOWN","details":{"reason":"SIGINT","timestamp":"2025-12-25T19:34:13.481Z"},"severity":"LOW"}
+{"timestamp":"2025-12-25T19:43:24.171Z","event":"SERVER_SHUTDOWN","details":{"reason":"SIGINT","timestamp":"2025-12-25T19:43:24.170Z"},"severity":"LOW"}

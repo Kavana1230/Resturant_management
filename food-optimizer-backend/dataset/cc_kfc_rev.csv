@@ -1,0 +1,122 @@
+review_id,outlet_name,outlet_location,platform,review_text,rating,review_date,order_type
+
+REV0001,KFC,City Center (Mangalore),Google,"The chicken was crispy and flavorful, loved the taste!",5,2024-07-01,Dine-in
+REV0002,KFC,City Center (Mangalore),Zomato,"Great food quality, but seating was a bit crowded.",4,2024-07-02,Dine-in
+REV0003,KFC,City Center (Mangalore),Swiggy,"Ordered burgers, they were fresh and tasty.",5,2024-07-03,Takeaway
+REV0004,KFC,City Center (Mangalore),Google,"The fries were hot and perfectly salted.",4,2024-07-04,Dine-in
+REV0005,KFC,City Center (Mangalore),Zomato,"Loved the bucket chicken, juicy and well cooked.",5,2024-07-05,Delivery
+REV0006,KFC,City Center (Mangalore),Google,"Spicy wings were delicious and perfectly cooked.",5,2024-07-06,Dine-in
+REV0007,KFC,City Center (Mangalore),Swiggy,"The rice bowl was filling and tasty.",4,2024-07-07,Takeaway
+REV0008,KFC,City Center (Mangalore),Google,"Good portion size, worth the money.",5,2024-07-08,Dine-in
+REV0009,KFC,City Center (Mangalore),Zomato,"The burger buns were soft and fresh.",4,2024-07-09,Dine-in
+REV0010,KFC,City Center (Mangalore),Google,"The popcorn chicken was crunchy and addictive.",5,2024-07-10,Dine-in
+REV0011,KFC,City Center (Mangalore),Swiggy,"Loved the smoky flavor in the grilled chicken.",5,2024-07-11,Takeaway
+REV0012,KFC,City Center (Mangalore),Google,"The coleslaw was fresh and creamy.",4,2024-07-12,Dine-in
+REV0013,KFC,City Center (Mangalore),Zomato,"The chicken strips were tender and juicy.",5,2024-07-13,Delivery
+REV0014,KFC,City Center (Mangalore),Google,"The spicy rice combo was filling and tasty.",4,2024-07-14,Dine-in
+REV0015,KFC,City Center (Mangalore),Swiggy,"The burger patties were well cooked and flavorful.",5,2024-07-15,Takeaway
+REV0016,KFC,City Center (Mangalore),Google,"Loved the crispy fries with extra seasoning.",5,2024-07-16,Dine-in
+REV0017,KFC,City Center (Mangalore),Zomato,"The chicken bucket was perfect for sharing.",5,2024-07-17,Dine-in
+REV0018,KFC,City Center (Mangalore),Google,"The wings had the right amount of spice.",4,2024-07-18,Dine-in
+REV0019,KFC,City Center (Mangalore),Swiggy,"The food was hot and fresh when served.",5,2024-07-19,Takeaway
+REV0020,KFC,City Center (Mangalore),Google,"The burger combo was satisfying and tasty.",5,2024-07-20,Dine-in
+REV0021,KFC,City Center (Mangalore),Zomato,"The chicken popcorn was crunchy and flavorful.",4,2024-07-21,Dine-in
+REV0022,KFC,City Center (Mangalore),Google,"The spicy wings were finger-licking good.",5,2024-07-22,Dine-in
+REV0023,KFC,City Center (Mangalore),Swiggy,"The fries were served hot and crispy.",4,2024-07-23,Takeaway
+REV0024,KFC,City Center (Mangalore),Google,"The rice bowl was tasty and filling.",5,2024-07-24,Dine-in
+REV0025,KFC,City Center (Mangalore),Zomato,"The burger buns were soft and fresh.",4,2024-07-25,Dine-in
+REV0026,KFC,City Center (Mangalore),Google,"The chicken strips were juicy and well cooked.",5,2024-07-26,Dine-in
+REV0027,KFC,City Center (Mangalore),Swiggy,"The popcorn chicken was crunchy and addictive.",5,2024-07-27,Takeaway
+REV0028,KFC,City Center (Mangalore),Google,"The smoky grilled chicken was delicious.",4,2024-07-28,Dine-in
+REV0029,KFC,City Center (Mangalore),Zomato,"The coleslaw was fresh and creamy.",5,2024-07-29,Dine-in
+REV0030,KFC,City Center (Mangalore),Google,"The spicy rice combo was filling and tasty.",4,2024-07-30,Dine-in
+REV0031,KFC,City Center (Mangalore),Swiggy,"The burger patties were flavorful and juicy.",5,2024-07-31,Takeaway
+REV0032,KFC,City Center (Mangalore),Google,"Loved the crispy fries with seasoning.",5,2024-08-01,Dine-in
+REV0033,KFC,City Center (Mangalore),Zomato,"The chicken bucket was perfect for sharing.",5,2024-08-02,Dine-in
+REV0034,KFC,City Center (Mangalore),Google,"The wings had the right amount of spice.",4,2024-08-03,Dine-in
+REV0035,KFC,City Center (Mangalore),Swiggy,"The food was hot and fresh when served.",5,2024-08-04,Takeaway
+REV0036,KFC,City Center (Mangalore),Google,"The burger combo was satisfying and tasty.",5,2024-08-05,Dine-in
+REV0037,KFC,City Center (Mangalore),Zomato,"The chicken popcorn was crunchy and flavorful.",4,2024-08-06,Dine-in
+REV0038,KFC,City Center (Mangalore),Google,"The spicy wings were finger-licking good.",5,2024-08-07,Dine-in
+REV0039,KFC,City Center (Mangalore),Swiggy,"The fries were served hot and crispy.",4,2024-08-08,Takeaway
+REV0040,KFC,City Center (Mangalore),Google,"The rice bowl was tasty and filling.",5,2024-08-09,Dine-in
+REV0041,KFC,City Center (Mangalore),Zomato,"The burger buns were soft and fresh.",4,2024-08-10,Dine-in
+REV0042,KFC,City Center (Mangalore),Google,"The chicken strips were juicy and well cooked.",5,2024-08-11,Dine-in
+REV0043,KFC,City Center (Mangalore),Swiggy,"The popcorn chicken was crunchy and addictive.",5,2024-08-12,Takeaway
+REV0044,KFC,City Center (Mangalore),Google,"The smoky grilled chicken was delicious.",4,2024-08-13,Dine-in
+REV0045,KFC,City Center (Mangalore),Zomato,"The coleslaw was fresh and creamy.",5,2024-08-14,Dine-in
+REV0046,KFC,City Center (Mangalore),Google,"The spicy rice combo was filling and tasty.",4,2024-08-15,Dine-in
+REV0047,KFC,City Center (Mangalore),Swiggy,"The burger patties were flavorful and juicy.",5,2024-08-16,Takeaway
+REV0048,KFC,City Center (Mangalore),Google,"Loved the crispy fries with seasoning.",5,2024-08-17,Dine-in
+REV0049,KFC,City Center (Mangalore),Zomato,"The chicken bucket was perfect for sharing.",5,2024-08-18,Dine-in
+REV0050,KFC,City Center (Mangalore),Google,"The wings had the right amount of spice.",4,2024-08-19,Dine-in
+REV0051,KFC,City Center (Mangalore),Swiggy,"The chicken popcorn was crunchy and flavorful.",5,2025-12-21,Takeaway
+REV0052,KFC,City Center (Mangalore),Google,"The spicy wings were finger-licking good.",4,2025-12-22,Dine-in
+REV0053,KFC,City Center (Mangalore),Zomato,"The fries were served hot and crispy.",5,2025-12-23,Dine-in
+REV0054,KFC,City Center (Mangalore),Google,"The rice bowl was tasty and filling.",4,2025-12-24,Dine-in
+REV0055,KFC,City Center (Mangalore),Swiggy,"The burger buns were soft and fresh.",5,2025-12-25,Takeaway
+REV0056,KFC,City Center (Mangalore),Google,"The chicken strips were juicy and well cooked.",5,2025-12-26,Dine-in
+REV0057,KFC,City Center (Mangalore),Zomato,"The popcorn chicken was crunchy and addictive.",4,2025-12-27,Dine-in
+REV0058,KFC,City Center (Mangalore),Google,"The smoky grilled chicken was delicious.",5,2025-12-28,Dine-in
+REV0059,KFC,City Center (Mangalore),Swiggy,"The coleslaw was fresh and creamy.",4,2025-12-29,Takeaway
+REV0060,KFC,City Center (Mangalore),Google,"The spicy rice combo was filling and tasty.",5,2025-12-30,Dine-in
+REV0061,KFC,City Center (Mangalore),Zomato,"The burger patties were flavorful and juicy.",4,2025-12-01,Dine-in
+REV0062,KFC,City Center (Mangalore),Google,"Loved the crispy fries with seasoning.",5,2025-12-02,Dine-in
+REV0063,KFC,City Center (Mangalore),Swiggy,"The chicken bucket was perfect for sharing.",5,2025-12-03,Takeaway
+REV0064,KFC,City Center (Mangalore),Google,"The wings had the right amount of spice.",4,2025-12-04,Dine-in
+REV0065,KFC,City Center (Mangalore),Zomato,"The food was hot and fresh when served.",5,2025-12-05,Dine-in
+REV0066,KFC,City Center (Mangalore),Google,"The burger combo was satisfying and tasty.",5,2025-12-06,Dine-in
+REV0067,KFC,City Center (Mangalore),Swiggy,"The chicken popcorn was crunchy and flavorful.",4,2025-12-07,Takeaway
+REV0068,KFC,City Center (Mangalore),Google,"The spicy wings were finger-licking good.",5,2025-12-08,Dine-in
+REV0069,KFC,City Center (Mangalore),Zomato,"The fries were served hot and crispy.",4,2025-12-09,Dine-in
+REV0070,KFC,City Center (Mangalore),Google,"The rice bowl was tasty and filling.",5,2025-12-10,Dine-in
+REV0071,KFC,City Center (Mangalore),Swiggy,"The burger buns were soft and fresh.",4,2025-12-11,Takeaway
+REV0072,KFC,City Center (Mangalore),Google,"The chicken strips were juicy and well cooked.",5,2025-12-12,Dine-in
+REV0073,KFC,City Center (Mangalore),Zomato,"The popcorn chicken was crunchy and addictive.",5,2025-12-13,Dine-in
+REV0074,KFC,City Center (Mangalore),Google,"The smoky grilled chicken was delicious.",4,2025-12-14,Dine-in
+REV0075,KFC,City Center (Mangalore),Swiggy,"The coleslaw was fresh and creamy.",5,2025-12-15,Takeaway
+REV0076,KFC,City Center (Mangalore),Google,"The spicy rice combo was filling and tasty.",4,2025-12-16,Dine-in
+REV0077,KFC,City Center (Mangalore),Zomato,"The burger patties were flavorful and juicy.",5,2025-12-17,Dine-in
+REV0078,KFC,City Center (Mangalore),Google,"Loved the crispy fries with seasoning.",5,2025-12-18,Dine-in
+REV0079,KFC,City Center (Mangalore),Swiggy,"The chicken bucket was perfect for sharing.",4,2025-12-19,Takeaway
+REV0080,KFC,City Center (Mangalore),Google,"The wings had the right amount of spice.",5,2025-12-20,Dine-in
+REV0081,KFC,City Center (Mangalore),Zomato,"The food was hot and fresh when served.",4,2025-12-21,Dine-in
+REV0082,KFC,City Center (Mangalore),Google,"The burger combo was satisfying and tasty.",5,2025-12-22,Dine-in
+REV0083,KFC,City Center (Mangalore),Swiggy,"The chicken popcorn was crunchy and flavorful.",5,2025-12-23,Takeaway
+REV0084,KFC,City Center (Mangalore),Google,"The spicy wings were finger-licking good.",4,2025-12-24,Dine-in
+REV0085,KFC,City Center (Mangalore),Zomato,"The fries were served hot and crispy.",5,2025-12-25,Dine-in
+REV0086,KFC,City Center (Mangalore),Google,"The rice bowl was tasty and filling.",4,2025-12-26,Dine-in
+REV0087,KFC,City Center (Mangalore),Swiggy,"The burger buns were soft and fresh.",5,2025-12-27,Takeaway
+REV0088,KFC,City Center (Mangalore),Google,"The chicken strips were juicy and well cooked.",5,2025-12-28,Dine-in
+REV0089,KFC,City Center (Mangalore),Zomato,"The popcorn chicken was crunchy and addictive.",4,2025-12-29,Dine-in
+REV0090,KFC,City Center (Mangalore),Google,"The smoky grilled chicken was delicious.",5,2025-12-30,Dine-in
+REV0091,KFC,City Center (Mangalore),Swiggy,"The coleslaw was fresh and creamy.",4,2025-12-01,Takeaway
+REV0092,KFC,City Center (Mangalore),Google,"The spicy rice combo was filling and tasty.",5,2025-12-02,Dine-in
+REV0093,KFC,City Center (Mangalore),Zomato,"The burger patties were flavorful and juicy.",4,2025-12-03,Dine-in
+REV0094,KFC,City Center (Mangalore),Google,"Loved the crispy fries with seasoning.",5,2025-12-04,Dine-in
+REV0095,KFC,City Center (Mangalore),Swiggy,"The chicken bucket was perfect for sharing.",5,2025-12-05,Takeaway
+REV0096,KFC,City Center (Mangalore),Google,"The wings had the right amount of spice.",4,2025-12-06,Dine-in
+REV0097,KFC,City Center (Mangalore),Zomato,"The food was hot and fresh when served.",5,2025-12-07,Dine-in
+REV0098,KFC,City Center (Mangalore),Google,"The burger combo was satisfying and tasty.",5,2025-12-08,Dine-in
+REV0099,KFC,City Center (Mangalore),Swiggy,"The chicken popcorn was crunchy and flavorful.",4,2025-12-09,Takeaway
+REV0100,KFC,City Center (Mangalore),Google,"The spicy wings were finger-licking good.",5,2025-12-10,Dine-in
+REV0101,KFC,City Center (Mangalore),Zomato,"The fries were served hot and crispy.",4,2026-01-11,Dine-in
+REV0102,KFC,City Center (Mangalore),Google,"The rice bowl was tasty and filling.",5,2026-01-12,Dine-in
+REV0103,KFC,City Center (Mangalore),Swiggy,"The burger buns were soft and fresh.",4,2026-01-13,Takeaway
+REV0104,KFC,City Center (Mangalore),Google,"The chicken strips were juicy and well cooked.",5,2026-01-14,Dine-in
+REV0105,KFC,City Center (Mangalore),Zomato,"The popcorn chicken was crunchy and addictive.",5,2026-01-15,Dine-in
+REV0106,KFC,City Center (Mangalore),Google,"The smoky grilled chicken was delicious.",4,2026-01-16,Dine-in
+REV0107,KFC,City Center (Mangalore),Swiggy,"The coleslaw was fresh and creamy.",5,2026-01-17,Takeaway
+REV0108,KFC,City Center (Mangalore),Google,"The spicy rice combo was filling and tasty.",4,2026-01-18,Dine-in
+REV0109,KFC,City Center (Mangalore),Zomato,"The burger patties were flavorful and juicy.",5,2026-01-19,Dine-in
+REV0110,KFC,City Center (Mangalore),Google,"Loved the crispy fries with seasoning.",5,2026-01-20,Dine-in
+REV0111,KFC,City Center (Mangalore),Swiggy,"The chicken bucket was perfect for sharing.",4,2026-01-21,Takeaway
+REV0112,KFC,City Center (Mangalore),Google,"The wings had the right amount of spice.",5,2026-01-22,Dine-in
+REV0113,KFC,City Center (Mangalore),Zomato,"The food was hot and fresh when served.",4,2026-01-23,Dine-in
+REV0114,KFC,City Center (Mangalore),Google,"The burger combo was satisfying and tasty.",5,2026-01-24,Dine-in
+REV0115,KFC,City Center (Mangalore),Swiggy,"The chicken popcorn was crunchy and flavorful.",5,2026-01-25,Takeaway
+REV0116,KFC,City Center (Mangalore),Google,"The spicy wings were finger-licking good.",4,2026-01-26,Dine-in
+REV0117,KFC,City Center (Mangalore),Zomato,"The fries were served hot and crispy.",5,2026-01-27,Dine-in
+REV0118,KFC,City Center (Mangalore),Google,"The rice bowl was tasty and filling.",4,2026-01-28,Dine-in
+REV0119,KFC,City Center (Mangalore),Swiggy,"The burger buns were soft and fresh.",5,2026-01-29,Takeaway
+REV0120,KFC,City Center (Mangalore),Google,"The chicken strips were juicy and well cooked.",5,2026-01-30,Dine-in

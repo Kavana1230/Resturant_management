@@ -1,0 +1,251 @@
+review_id,outlet_name,outlet_location,platform,review_text,rating,review_date,order_type
+REV0001,KFC,Forum Mall (Mangalore),Zomato,Food arrived late but taste was decent.,4,2/14/2023,Dine-in
+REV0002,KFC,Forum Mall (Mangalore),Swiggy,"Loved the burgers, will order again.",4,2/22/2023,Dine-in
+REV0003,KFC,Forum Mall (Mangalore),Google,Best fried chicken in the mall.,1,10/17/2023,Takeaway
+REV0004,KFC,Forum Mall (Mangalore),Google,Chicken was too oily this time.,4,11/10/2023,Delivery
+REV0005,KFC,Forum Mall (Mangalore),Zomato,Not satisfied with the portion size.,1,5/11/2024,Takeaway
+REV0006,KFC, ,Swiggy,Staff was polite and place was clean.,3,3/11/2024,Takeaway
+REV0007,KFC,Forum Mall (Mangalore),Google, The food was delicious and perfectly cooked.”,2,2/24/2024,Delivery
+REV0008,KFC,Forum Mall (Mangalore),Google,Poor quality food.,1,3/7/2024,Takeaway
+REV0009,KFC,Forum Mall (Mangalore),Zomato,Chicken was crispy on the outside and juicy inside.”,1,2/16/2024,Dine-in
+REV0010,KFC,Forum Mall (Mangalore),Swiggy,Food tasted bland and lacked seasoning.,4,2/27/2023,Dine-in
+REV0011,KFC,Forum Mall (Mangalore),Zomato,Packaging was neat and food was fresh.,2,5/6/2024,Delivery
+REV0012,KFC,Forum Mall (Mangalore),Swiggy,Fresh ingredients and great flavor,5,3/20/2024,Dine-in
+REV0013,KFC,Forum Mall (Mangalore),Swiggy,"Too oily and heavy, couldn’t finish the meal",5,6/8/2023,Dine-in
+REV0014,KFC,Forum Mall (Mangalore),Google,Food quality has gone down recently.,4,6/20/2024,Dine-in
+REV0015,KFC,Forum Mall (Mangalore),Google,Overcooked and dry chicken,3,3/26/2024,Delivery
+REV0016,KFC,Forum Mall (Mangalore),Swiggy,Authentic taste and good portion size.,5,6/23/2024,Dine-in
+REV0017,KFC,Forum Mall (Mangalore),Zomato,The food was absolutely delicious and full of flavor.,1,4/3/2023,Delivery
+REV0018,KFC,Forum Mall (Mangalore),Zomato,"Chicken was crispy, juicy, and perfectly seasoned.”",4,3/17/2024,Dine-in
+REV0019,KFC,Forum Mall (Mangalore),Swiggy,The meal was enjoyable with rich flavors and good texture.,2,1/13/2023,Dine-in
+REV0020,KFC,Forum Mall (Mangalore),Google,The good had a great taste but the quantity is less,3,2/27/2023,Takeaway
+REV0021,KFC,Forum Mall (Mangalore),Swiggy,The food was average in taste.,2,7/2/2024,Dine-in
+REV0022,KFC,Forum Mall (Mangalore),Google,Food quality was impressive and tasted really good.,1,7/2/2023,Dine-in
+REV0023,KFC,Forum Mall (Mangalore),Zomato,Great taste and fast delivery.,3,2/7/2024,Takeaway
+REV0024,KFC,Forum Mall (Mangalore),Google,Food arrived late but taste was decent.,5,11/10/2023,Takeaway
+REV0025,KFC,Forum Mall (Mangalore),Google,Packaging was neat and food was fresh.,4,1/16/2023,Dine-in
+REV0026,KFC,Forum Mall (Mangalore),Google,Taste was decent but could be better.,2,5/1/2023,Takeaway
+REV0027,KFC,Forum Mall (Mangalore),Google,"Enjoyed the meal, no complaints about taste.",3,4/2/2023,Dine-in
+REV0028,KFC,Forum Mall (Mangalore),Zomato,Best fried chicken in the mall.,3,4/14/2023,Takeaway
+REV0029,KFC,Forum Mall (Mangalore),Swiggy,Service was slow but the chicken tasted good.,4,5/27/2023,Takeaway
+REV0030,KFC,Forum Mall (Mangalore),Google,The dish had a nice depth of flavor,2,1/3/2024,Delivery
+REV0031,KFC,Forum Mall (Mangalore),Swiggy,Staff was polite and place was clean.,1,1/17/2023,Takeaway
+REV0032,KFC,Forum Mall (Mangalore),Swiggy,The dish was very enjoyable.,3,6/27/2024,Delivery
+REV0033,KFC,Forum Mall (Mangalore),Zomato,"The food was delicious, well prepared, and enjoyable from the first bite to the last",3,9/21/2023,Takeaway
+REV0034,KFC,Forum Mall (Mangalore),Zomato,Well cooked and nicely seasoned.,5,8/21/2024,Delivery
+REV0035,KFC,Forum Mall (Mangalore),Zomato,"Really liked the overall taste, as the flavors were strong but not overpowering",1,6/3/2024,Takeaway
+REV0036,KFC,Forum Mall (Mangalore),Zomato,Not satisfied with the portion size.,5,6/9/2023,Dine-in
+REV0037,KFC,Forum Mall (Mangalore),Google,"The food had a rich aroma, great texture, and a very pleasing taste.",4,3/15/2024,Delivery
+REV0038,KFC,Forum Mall (Mangalore),Zomato,The dish tasted fresh and had a great balance of spices and texture.,4,5/29/2023,Dine-in
+REV0039,KFC,Forum Mall (Mangalore),Zomato,"Loved the burgers, will order again.",5,2/1/2024,Delivery
+REV0040,KFC,Forum Mall (Mangalore),Google,"Each item was cooked properly and had a consistent, enjoyable flavor",2,8/23/2023,Delivery
+REV0041,KFC,Forum Mall (Mangalore),Zomato,Enjoyed the freshness of the food.,3,10/3/2023,Delivery
+REV0042,KFC,Forum Mall (Mangalore),Swiggy,"Food was hot and crispy, really enjoyed it.",4,12/25/2023,Delivery
+REV0043,KFC,Forum Mall (Mangalore),Google,"Loved the burgers, will order again.",2,6/20/2024,Takeaway
+REV0044,KFC,Forum Mall (Mangalore),Zomato,Very enjoyable meal with good flavor and satisfying portion size,5,6/16/2023,Takeaway
+REV0045,KFC,Forum Mall (Mangalore),Zomato,Great taste and fast delivery. ,5,6/19/2023,Takeaway
+REV0046,KFC,Forum Mall (Mangalore),Zomato,The food tasted fresh and had a nice balance between spice and seasoning,4,7/20/2023,Takeaway
+REV0047,KFC,Forum Mall (Mangalore),Google,Chicken was too oily this time.,1,5/30/2023,Takeaway
+REV0048,KFC,Forum Mall (Mangalore),Swiggy,Packaging was neat and food was fresh.,2,11/18/2023,Delivery
+REV0049,KFC,Forum Mall (Mangalore),Swiggy,"The dish was flavorful, filling, and met all expectations in terms of taste.",1,6/18/2023,Dine-in
+REV0050,KFC,Forum Mall (Mangalore),Zomato,Not satisfied with the portion size.,1,8/20/2024,Takeaway
+REV0051,KFC,Forum Mall (Mangalore),Google,"The food was well cooked, tasty, and had a very appealing flavor profile",4,6/15/2023,Dine-in
+REV0052,KFC,Forum Mall (Mangalore),Zomato,Staff was polite and place was clean.,1,4/6/2024,Delivery
+REV0053,KFC,Forum Mall (Mangalore),Swiggy,Chicken was too oily this time.,5,5/20/2024,Delivery
+REV0054,KFC,Forum Mall (Mangalore),Swiggy,The food had a balanced taste and was well prepared,1,8/4/2024,Delivery
+REV0055,KFC,Forum Mall (Mangalore),Swiggy,Nicely prepared dish with good flavor and quality,5,2/2/2023,Takeaway
+REV0056,KFC,Forum Mall (Mangalore),Google,Staff was polite and place was clean.,2,6/6/2023,Delivery
+REV0057,KFC,Forum Mall (Mangalore),Swiggy,"Overall, the food was flavorful, satisfying, and enjoyable",2,2/6/2023,Dine-in
+REV0058,KFC,Forum Mall (Mangalore),Google,Food arrived late but taste was decent.,3,3/16/2024,Takeaway
+REV0059,KFC,Forum Mall (Mangalore),Swiggy,Service was slow but the chicken tasted good.,3,4/11/2024,Takeaway
+REV0060,KFC,Forum Mall (Mangalore),Zomato,Chicken was too oily this time.,1,1/4/2023,Dine-in
+REV0061,KFC,Forum Mall (Mangalore),Google,Staff was polite and place was clean.,5,3/18/2023,Takeaway
+REV0062,KFC,Forum Mall (Mangalore),Zomato,"Loved the burgers, will order again.",4,1/19/2024,Takeaway
+REV0063,KFC,Forum Mall (Mangalore),Zomato,"Overall, the food tasted great",1,4/24/2023,Takeaway
+REV0064,KFC,Forum Mall (Mangalore),Zomato,Service was slow but the chicken tasted good.,5,4/14/2024,Takeaway
+REV0065,KFC,Forum Mall (Mangalore),Google,Staff was polite and place was clean.,4,6/17/2024,Delivery
+REV0066,KFC,Forum Mall (Mangalore),Google,Best fried chicken in the mall.,3,10/18/2023,Takeaway
+REV0067,KFC,Forum Mall (Mangalore),Swiggy,overall it was fine,3,6/8/2023,Takeaway
+REV0068,KFC,Forum Mall (Mangalore),Google,"food was great reallyt loved the food, iwiuld give it a full rate",5,8/2/2023,Delivery
+REV0069,KFC,Forum Mall (Mangalore),Swiggy,enjoyed my meal.,4,12/19/2023,Takeaway
+REV0070,KFC,Forum Mall (Mangalore),Zomato,"had the mid lunchg, taste is good",3,1/9/2024,Delivery
+REV0071,KFC,Forum Mall (Mangalore),Swiggy,Chicken was too oily this time.,3,1/21/2024,Dine-in
+REV0072,KFC,Forum Mall (Mangalore),Google,"Loved the burgers, will order again.",5,2/2/2023,Delivery
+REV0073,KFC,Forum Mall (Mangalore),Google,Best fried chicken in the mall.,4,4/4/2024,Dine-in
+REV0074,KFC,Forum Mall (Mangalore),Swiggy,Food arrived late but taste was decent.,1,1/15/2024,Delivery
+REV0075,KFC,Forum Mall (Mangalore),Google,"Food was hot and crispy, really enjoyed it.",4,1/24/2024,Delivery
+REV0076,KFC,Forum Mall (Mangalore),Google,The food was average in taste.,5,7/30/2023,Delivery
+REV0077,KFC,Forum Mall (Mangalore),Swiggy,Packaging was neat and food was fresh.,4,7/12/2024,Dine-in
+REV0078,KFC,Forum Mall (Mangalore),Google,Food arrived late but taste was decent.,3,3/21/2024,Takeaway
+REV0079,KFC,Forum Mall (Mangalore),Swiggy,Food was fine,2,1/10/2024,Takeaway
+REV0080,KFC,Forum Mall (Mangalore),Swiggy,"Food was hot and crispy, really enjoyed it.",4,7/22/2024,Delivery
+REV0081,KFC,Forum Mall (Mangalore),Google,"Loved the burgers, will order again.",2,3/30/2023,Takeaway
+REV0082,KFC,Forum Mall (Mangalore),Swiggy,Chicken was too oily this time.,3,6/3/2024,Takeaway
+REV0083,KFC,Forum Mall (Mangalore),Swiggy,Staff was polite and place was clean.,5,1/27/2024,Dine-in
+REV0084,KFC,Forum Mall (Mangalore),Google,"Loved the burgers, will order again.",4,12/3/2023,Takeaway
+REV0085,KFC,Forum Mall (Mangalore),Google,Packaging was neat and food was fresh.,4,1/22/2024,Takeaway
+REV0086,KFC,Forum Mall (Mangalore),Google,Staff was polite and place was clean.,5,1/30/2024,Delivery
+REV0087,KFC,Forum Mall (Mangalore),Google,Best fried chicken in the mall.,5,10/15/2023,Dine-in
+REV0088,KFC,Forum Mall (Mangalore),Swiggy,Chicken was too oily this time.,4,5/22/2024,Delivery
+REV0089,KFC,Forum Mall (Mangalore),Swiggy,Best fried chicken in the mall.,3,6/25/2023,Delivery
+REV0090,KFC,Forum Mall (Mangalore),Google,Not satisfied with the portion size.,3,3/23/2024,Dine-in
+REV0091,KFC,Forum Mall (Mangalore),Swiggy,Food arrived late but taste was decent.,5,2/18/2023,Takeaway
+REV0092,KFC,Forum Mall (Mangalore),Swiggy,"Loved the burgers, will order again.",2,11/18/2023,Dine-in
+REV0093,KFC,Forum Mall (Mangalore),Google,Not satisfied with the portion size.,1,10/11/2023,Dine-in
+REV0094,KFC,Forum Mall (Mangalore),Zomato,Best fried chicken in the mall.,4,1/7/2024,Takeaway
+REV0095,KFC,Forum Mall (Mangalore),Swiggy,"The flavors were smooth, balanced, and enjoyable",5,2/25/2024,Dine-in
+REV0096,KFC,Forum Mall (Mangalore),Zomato,Food was delicious and clearly prepared with attention to taste.,3,12/19/2023,Dine-in
+REV0097,KFC,Forum Mall (Mangalore),Google,Service was slow but the chicken tasted good.,5,9/9/2023,Dine-in
+REV0098,KFC,Forum Mall (Mangalore),Swiggy,Food arrived late but taste was decent.,3,11/22/2023,Takeaway
+REV0099,KFC,Forum Mall (Mangalore),Swiggy,"The food was filling, tasty, and well cooked",5,1/28/2023,Delivery
+REV0100,KFC,Forum Mall (Mangalore),Google,Chicken was too oily this time.,3,6/26/2023,Takeaway
+REV0101,KFC,Forum Mall (Mangalore),Google,Really enjoyed the rich taste and overall quality of the food.,1,3/14/2024,Delivery
+REV0102,KFC,Forum Mall (Mangalore),Google,The dish tasted fresh and had a very pleasant flavor,3,11/27/2023,Delivery
+REV0103,KFC,Forum Mall (Mangalore),Google,"Food quality was good, with consistent taste in every bite.",4,8/27/2023,Delivery
+REV0104,KFC,Forum Mall (Mangalore),Zomato,The meal was flavorful and satisfying without being too heavy,4,1/12/2023,Delivery
+REV0105,KFC,Forum Mall (Mangalore),Zomato,Nicely cooked food with good seasoning and taste,1,7/1/2024,Delivery
+REV0106,KFC,Forum Mall (Mangalore),Swiggy,The flavors were enjoyable and the food was well prepared.,1,5/12/2023,Dine-in
+REV0107,KFC,Forum Mall (Mangalore),Zomato,"The dish was well cooked and had a rich, satisfying taste",1,10/18/2023,Delivery
+REV0108,KFC,Forum Mall (Mangalore),Swiggy,Food tasted fresh and had a very enjoyable texture,5,5/18/2023,Delivery
+REV0109,KFC,Forum Mall (Mangalore),Google,The flavor was consistent and pleasant throughout the meal.,4,1/16/2024,Delivery
+REV0110,KFC,Forum Mall (Mangalore),Swiggy,"Really liked the taste, as the food was cooked just right.",1,10/5/2023,Delivery
+REV0111,KFC,Forum Mall (Mangalore),Google,Best fried chicken in the mall.,1,6/13/2024,Delivery
+REV0112,KFC,Forum Mall (Mangalore),Google,Staff was polite and place was clean.,1,4/30/2024,Dine-in
+REV0113,KFC,Forum Mall (Mangalore),Swiggy,"Loved the burgers, will order again.",4,6/10/2023,Takeaway
+REV0114,KFC,Forum Mall (Mangalore),Zomato,Great taste and fast delivery.,2,1/28/2023,Dine-in
+REV0115,KFC,Forum Mall (Mangalore),Zomato,Great taste and fast delivery.,5,4/3/2024,Delivery
+REV0116,KFC,Forum Mall (Mangalore),Google,The dish had good seasoning and a very satisfying flavor,5,6/16/2024,Dine-in
+REV0117,KFC,Forum Mall (Mangalore),Zomato,Packaging was neat and food was fresh.,5,8/29/2023,Delivery
+REV0118,KFC,Forum Mall (Mangalore),Zomato,Best fried chicken in the mall.,3,4/9/2024,Takeaway
+REV0119,KFC,Forum Mall (Mangalore),Zomato,Staff was polite and place was clean.,4,8/30/2023,Takeaway
+REV0120,KFC,Forum Mall (Mangalore),Swiggy,Chicken was too oily this time.,3,9/20/2023,Dine-in
+REV0121,KFC,Forum Mall (Mangalore),Swiggy,Best fried chicken in the mall.,2,11/11/2023,Takeaway
+REV0122,KFC,Forum Mall (Mangalore),Swiggy,Not satisfied with the portion size.,4,6/14/2024,Dine-in
+REV0123,KFC,Forum Mall (Mangalore),Swiggy,Staff was polite and place was clean.,3,5/18/2023,Takeaway
+REV0124,KFC,Forum Mall (Mangalore),Zomato,Service was slow but the chicken tasted good.,1,9/20/2023,Delivery
+REV0125,KFC,Forum Mall (Mangalore),Google,Not satisfied with the portion size.,1,7/20/2023,Delivery
+REV0126,KFC,Forum Mall (Mangalore),Swiggy,"Loved the burgers, will order again.",4,8/11/2024,Delivery
+REV0127,KFC,Forum Mall (Mangalore),Google,Chicken was too oily this time.,2,11/29/2023,Dine-in
+REV0128,KFC,Forum Mall (Mangalore),Swiggy,Great taste and fast delivery.,1,9/18/2023,Dine-in
+REV0129,KFC,Forum Mall (Mangalore),Swiggy,"Loved the burgers, will order again.",3,3/31/2024,Dine-in
+REV0130,KFC,Forum Mall (Mangalore),Swiggy,Best fried chicken in the mall.,3,7/9/2024,Takeaway
+REV0131,KFC,Forum Mall (Mangalore),Zomato,"Food was hot and crispy, really enjoyed it.",3,1/14/2024,Takeaway
+REV0132,KFC,Forum Mall (Mangalore),Zomato,Packaging was neat and food was fresh.,4,3/4/2023,Dine-in
+REV0133,KFC,Forum Mall (Mangalore),Swiggy,Staff was polite and place was clean.,1,12/5/2023,Delivery
+REV0134,KFC,Forum Mall (Mangalore),Google,Not satisfied with the portion size.,4,8/23/2024,Takeaway
+REV0135,KFC,Forum Mall (Mangalore),Google,Packaging was neat and food was fresh.,4,10/30/2023,Dine-in
+REV0136,KFC,Forum Mall (Mangalore),Swiggy,Food arrived late but taste was decent.,5,3/12/2023,Dine-in
+REV0137,KFC,Forum Mall (Mangalore),Zomato,Not satisfied with the portion size.,5,1/19/2023,Dine-in
+REV0138,KFC,Forum Mall (Mangalore),Google,Great taste and fast delivery.,3,10/3/2023,Takeaway
+REV0139,KFC,Forum Mall (Mangalore),Google,Service was slow but the chicken tasted good.,1,3/31/2024,Delivery
+REV0140,KFC,Forum Mall (Mangalore),Google,Best fried chicken in the mall.,4,1/14/2024,Delivery
+REV0141,KFC,Forum Mall (Mangalore),Swiggy,Best fried chicken in the mall.,3,1/18/2023,Dine-in
+REV0142,KFC,Forum Mall (Mangalore),Swiggy,Packaging was neat and food was fresh.,3,3/21/2024,Delivery
+REV0143,KFC,Forum Mall (Mangalore),Swiggy,Great taste and fast delivery.,4,7/18/2024,Dine-in
+REV0144,KFC,Forum Mall (Mangalore),Swiggy,Great taste and fast delivery.,5,6/12/2024,Delivery
+REV0145,KFC,Forum Mall (Mangalore),Swiggy,Staff was polite and place was clean.,1,7/30/2024,Dine-in
+REV0146,KFC,Forum Mall (Mangalore),Zomato,Great taste and fast delivery.,3,11/6/2023,Dine-in
+REV0147,KFC,Forum Mall (Mangalore),Swiggy,Not satisfied with the portion size.,1,8/22/2024,Dine-in
+REV0148,KFC,Forum Mall (Mangalore),Swiggy,"Loved the burgers, will order again.",1,9/12/2023,Takeaway
+REV0149,KFC,Forum Mall (Mangalore),Zomato,Not satisfied with the portion size.,3,1/13/2023,Takeaway
+REV0150,KFC,Forum Mall (Mangalore),Zomato,Packaging was neat and food was fresh.,1,10/20/2023,Delivery
+REV0151,KFC,Forum Mall (Mangalore),Swiggy,"Loved the burgers, will order again.",3,9/21/2023,Takeaway
+REV0152,KFC,Forum Mall (Mangalore),Zomato,Service was slow but the chicken tasted good.,4,11/11/2023,Dine-in
+REV0153,KFC,Forum Mall (Mangalore),Swiggy,Food arrived late but taste was decent.,4,7/9/2023,Takeaway
+REV0154,KFC,Forum Mall (Mangalore),Google,"The dish had a great combination of flavor, texture, and freshness.",5,1/2/2024,Dine-in
+REV0155,KFC,Forum Mall (Mangalore),Google,Packaging was neat and food was fresh.,4,11/18/2023,Takeaway
+REV0156,KFC,Forum Mall (Mangalore),Google,Not Tasty,1,7/25/2023,Dine-in
+REV0157,KFC,Forum Mall (Mangalore),Google,Staff was polite and place was clean.,4,2/11/2023,Delivery
+REV0158,KFC,Forum Mall (Mangalore),Google,Not satisfied with the portion size.,3,9/11/2023,Delivery
+REV0159,KFC,Forum Mall (Mangalore),Zomato,Best fried chicken in the mall.,2,7/19/2023,Dine-in
+REV0160,KFC,Forum Mall (Mangalore),Zomato,Staff was polite and place was clean.,3,1/14/2024,Delivery
+REV0161,KFC,Forum Mall (Mangalore),Google,Enjoyed the taste and quality of the food throughout the meal,2,8/20/2024,Delivery
+REV0162,KFC,Forum Mall (Mangalore),Google,Every bite was flavorful and enjoyable.,5,1/17/2024,Dine-in
+REV0163,KFC,Forum Mall (Mangalore),Zomato,Great taste and fast delivery.,3,7/28/2024,Takeaway
+REV0164,KFC,Forum Mall (Mangalore),Zomato,Packaging was neat and food was fresh.,3,6/8/2023,Delivery
+REV0165,KFC,Forum Mall (Mangalore),Google,"Food was hot and crispy, really enjoyed it.",4,4/15/2023,Delivery
+REV0166,KFC,Forum Mall (Mangalore),Swiggy,Perfectly cooked with a great balance of spices.,5,10/10/2023,Takeaway
+REV0167,KFC,Forum Mall (Mangalore),Swiggy,Great taste and fast delivery.,4,8/4/2024,Dine-in
+REV0168,KFC,Forum Mall (Mangalore),Swiggy,"The dish was flavorful, well cooked, and enjoyable to eat",4,6/25/2023,Delivery
+REV0169,KFC,Forum Mall (Mangalore),Swiggy,Too oily,1,7/28/2024,Delivery
+REV0170,KFC,Forum Mall (Mangalore),Swiggy,Food arrived late but taste was decent.,1,6/21/2024,Dine-in
+REV0171,KFC,Forum Mall (Mangalore),Zomato,Really liked the freshness and quality reflected in the taste of the food.,3,8/4/2024,Dine-in
+REV0172,KFC,Forum Mall (Mangalore),Swiggy,Not satisfied with the portion size.,2,9/26/2023,Takeaway
+REV0173,KFC,Forum Mall (Mangalore),Zomato,The meal was very satisfying with good taste and texture.,2,8/16/2023,Delivery
+REV0174,KFC,Forum Mall (Mangalore),Zomato,Staff was polite and place was clean.,5,5/31/2024,Dine-in
+REV0175,KFC,Forum Mall (Mangalore),Google,The food was well seasoned and cooked to perfection.,1,8/14/2024,Delivery
+REV0176,KFC,Forum Mall (Mangalore),Swiggy,"The food was cooked evenly and had a pleasant, rich taste.",2,1/16/2023,Takeaway
+REV0177,KFC,Forum Mall (Mangalore),Zomato,"Loved the burgers, will order again.",5,1/24/2023,Takeaway
+REV0178,KFC,Forum Mall (Mangalore),Google,Chicken was too oily this time.,2,1/24/2024,Dine-in
+REV0179,KFC,Forum Mall (Mangalore),Zomato,Extremely oily and hard to eat,1,5/11/2023,Dine-in
+REV0180,KFC,Forum Mall (Mangalore),Zomato,"The food was flavorful, filling, and very enjoyable overall",2,5/28/2024,Delivery
+REV0181,KFC,Forum Mall (Mangalore),Zomato,"Really enjoyed the texture and taste of the food, which was cooked just right",3,7/26/2023,Delivery
+REV0182,KFC,Forum Mall (Mangalore),Google,Not satisfied with the portion size.,1,5/6/2023,Dine-in
+REV0183,KFC,Forum Mall (Mangalore),Zomato,Chicken was dry and overcooked.,1,4/4/2024,Delivery
+REV0184,KFC,Forum Mall (Mangalore),Google,Best fried chicken in the mall.,4,4/17/2024,Dine-in
+REV0185,KFC,Forum Mall (Mangalore),Google,Service was slow but the chicken tasted good.,5,4/13/2023,Delivery
+REV0186,KFC,Forum Mall (Mangalore),Zomato,"The dish tasted fresh, flavorful, and well prepared.",2,1/24/2023,Delivery
+REV0187,KFC,Forum Mall (Mangalore),Zomato,"Loved the burgers, will order again.",4,2/14/2023,Dine-in
+REV0188,KFC,Forum Mall (Mangalore),Swiggy,Staff was polite and place was clean.,3,2/28/2023,Takeaway
+REV0189,KFC,Forum Mall (Mangalore),Zomato,Great taste and fast delivery.,3,7/20/2023,Dine-in
+REV0190,KFC,Forum Mall (Mangalore),Zomato,Nicely prepared food with good taste and satisfying texture,1,2/19/2023,Takeaway
+REV0191,KFC,Forum Mall (Mangalore),Swiggy,"The flavors were bold, well developed, and enjoyable.",1,3/7/2023,Takeaway
+REV0192,KFC,Forum Mall (Mangalore),Zomato,Good flavor and texture.,1,1/22/2024,Dine-in
+REV0193,KFC,Forum Mall (Mangalore),Swiggy,Food tasted great and had a very satisfying balance of flavors,3,2/15/2023,Takeaway
+REV0194,KFC,Forum Mall (Mangalore),Google,The dish was delicious and filling,3,7/15/2024,Delivery
+REV0195,KFC,Forum Mall (Mangalore),Google,Food arrived late but taste was decent.,3,5/12/2024,Delivery
+REV0196,KFC,Forum Mall (Mangalore),Google,Great taste and fast delivery.,3,5/23/2023,Delivery
+REV0197,KFC,Forum Mall (Mangalore),Zomato,Chicken was too oily this time.,3,10/14/2023,Dine-in
+REV0198,KFC,Forum Mall (Mangalore),Zomato,The dish had a rich taste and was cooked perfectly without being too oily,2,3/18/2024,Takeaway
+REV0199,KFC,Forum Mall (Mangalore),Swiggy,"Every bite was flavorful, well seasoned, and clearly made with good quality ingredients.",3,4/29/2024,Delivery
+REV0200,KFC,Forum Mall (Mangalore),Google,Chicken was too bad,1,3/25/2024,Takeaway
+REV0201,KFC,Forum Mall (Mangalore),Zomato,The flavors were well balanced and the food was pleasant to eat,2,11/25/2023,Takeaway
+REV0202,KFC,Forum Mall (Mangalore),Swiggy,Not satisfied with the portion size.,1,11/12/2023,Dine-in
+REV0203,KFC,Forum Mall (Mangalore),Swiggy,Packaging was neat and food was fresh.,4,10/22/2023,Delivery
+REV0204,KFC,Forum Mall (Mangalore),Google,The flavors were mild,2,8/3/2024,Takeaway
+REV0205,KFC,Forum Mall (Mangalore),Zomato,The food was neither great nor bad,2,12/27/2023,Delivery
+REV0206,KFC,Forum Mall (Mangalore),Swiggy,Nicely seasoned and cooked just right,5,7/26/2023,Dine-in
+REV0207,KFC,Forum Mall (Mangalore),Google,The dish was nicely cooked with good seasoning and excellent flavor.,3,6/27/2024,Takeaway
+REV0208,KFC,Forum Mall (Mangalore),Zomato,Food tasted fresh and delicious.,2,7/20/2023,Takeaway
+REV0209,KFC,Forum Mall (Mangalore),Swiggy,"Loved the burgers, will order again.",5,6/6/2024,Delivery
+REV0210,KFC,Forum Mall (Mangalore),Google,"Food was hot, fresh, and full of flavor.",4,10/29/2023,Takeaway
+REV0211,KFC,Forum Mall (Mangalore),Swiggy,Loved the spiciness,1,1/12/2024,Takeaway
+REV0212,KFC,Forum Mall (Mangalore),Zomato,Chicken was too oily this time.,4,9/28/2023,Dine-in
+REV0213,KFC,Forum Mall (Mangalore),Google,Really enjoyed the taste and texture of the food.,5,2/4/2024,Takeaway
+REV0214,KFC,Forum Mall (Mangalore),Swiggy,Staff was polite and place was clean.,3,11/25/2023,Takeaway
+REV0215,KFC,Forum Mall (Mangalore),Zomato,The flavors were bold and delicious.,5,1/1/2023,Delivery
+REV0216,KFC,Forum Mall (Mangalore),Swiggy,Excellent taste and consistent quality.,5,4/1/2024,Dine-in
+REV0217,KFC,Forum Mall (Mangalore),Zomato,Food arrived late but taste was decent.,1,1/22/2024,Dine-in
+REV0218,KFC,Forum Mall (Mangalore),Swiggy,"Food quality was impressive, with great taste and proper cooking",4,3/12/2024,Delivery
+REV0219,KFC,Forum Mall (Mangalore),Google,Chicken was too oily this time.,2,1/16/2024,Dine-in
+REV0220,KFC,Forum Mall (Mangalore),Swiggy,Great taste and fast delivery.,2,10/12/2023,Dine-in
+REV0221,KFC,Forum Mall (Mangalore),Zomato,"The food was cooked perfectly, with rich flavors and a very satisfying taste.",3,1/5/2023,Dine-in
+REV0222,KFC,Forum Mall (Mangalore),Swiggy,Not satisfied with the portion size.,4,2/21/2024,Takeaway
+REV0223,KFC,Forum Mall (Mangalore),Swiggy,"Loved the way the flavors came together, making the dish very enjoyable.",3,8/3/2023,Delivery
+REV0224,KFC,Forum Mall (Mangalore),Swiggy,Food arrived late but taste was decent.,2,6/3/2024,Delivery
+REV0225,KFC,Forum Mall (Mangalore),Swiggy,Packaging was neat and food was fresh.,3,4/27/2024,Takeaway
+REV0226,KFC,Forum Mall (Mangalore),Google,"Food was hot and crispy, really enjoyed it.",4,7/28/2023,Delivery
+REV0227,KFC,Forum Mall (Mangalore),Google,food was not good,1,7/8/2024,Takeaway
+REV0228,KFC,Forum Mall (Mangalore),Swiggy,"The taste was rich and consistent, making the food quite satisfying",3,2/23/2024,Delivery
+REV0229,KFC,Forum Mall (Mangalore),Google,Nicely cooked with good seasoning,4,3/20/2023,Delivery
+REV0230,KFC,Forum Mall (Mangalore),Swiggy,The dish was enjoyable to eat,4,7/28/2023,Dine-in
+REV0231,KFC,Forum Mall (Mangalore),Swiggy,Nicely prepared food,3,1/18/2023,Takeaway
+REV0232,KFC,Forum Mall (Mangalore),Zomato,Great taste and fast delivery.,3,3/1/2023,Dine-in
+REV0233,KFC,Forum Mall (Mangalore),Swiggy,The flavors were pleasant,2,6/16/2024,Dine-in
+REV0234,KFC,Forum Mall (Mangalore),Zomato,"Enjoyed the meal, no complaints about taste",2,1/17/2023,Delivery
+REV0235,KFC,Forum Mall (Mangalore),Zomato,The dish was tasty and satisfying.,3,3/24/2024,Delivery
+REV0236,KFC,Forum Mall (Mangalore),Google,Tasted good overall.,5,5/29/2023,Takeaway
+REV0237,KFC,Forum Mall (Mangalore),Google,The food was not Fresh,1,7/7/2023,Dine-in
+REV0238,KFC,Forum Mall (Mangalore),Swiggy,Good flavor but could be slightly spicier.,5,10/29/2023,Delivery
+REV0239,KFC,Forum Mall (Mangalore),Zomato,Service was slow but the chicken tasted good.,5,3/18/2023,Takeaway
+REV0240,KFC,Forum Mall (Mangalore),Swiggy,Nicely cooked with decent seasoning,4,4/7/2024,Takeaway
+REV0241,KFC,Forum Mall (Mangalore),Google,One of the best meals I’ve had recently.,1,1/3/2023,Delivery
+REV0242,KFC,Forum Mall (Mangalore),Google,The food exceeded my expectations,2,4/11/2024,Takeaway
+REV0243,KFC,Forum Mall (Mangalore),Zomato,Packaging was neat and food was fresh.,3,5/17/2024,Dine-in
+REV0244,KFC,Forum Mall (Mangalore),Zomato,Loved the texture and seasoning of the dish.,3,6/23/2023,Dine-in
+REV0245,KFC,Forum Mall (Mangalore),Zomato,"Food was hot, fresh, and very tasty.",1,2/7/2023,Dine-in
+REV0246,KFC,Forum Mall (Mangalore),Google,"Loved the burgers, will order again.",2,5/15/2024,Dine-in
+REV0247,KFC,Forum Mall (Mangalore),Swiggy,"Food was hot and crispy, really enjoyed it.",1,10/3/2023,Dine-in
+REV0248,KFC,Forum Mall (Mangalore),Zomato,The flavors were rich and well balanced,4,1/17/2023,Takeaway
+REV0249,KFC,Forum Mall (Mangalore),Google,Not satisfied with the portion size.,3,4/12/2024,Takeaway
+REV0250,KFC,Forum Mall (Mangalore),Swiggy,Everything tasted fresh and well prepared.,4,9/27/2023,Delivery

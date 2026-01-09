@@ -1,0 +1,7 @@
+{
+  "burger": ["bun", "patty", "lettuce", "sauce"],
+  "pizza": ["dough", "cheese", "tomato sauce"],
+  "fried_chicken": ["chicken", "oil", "spices"],
+  "rice": ["rice", "curry"],
+  "noodles": ["noodles", "vegetables", "sauce"]
+}

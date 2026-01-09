@@ -1,0 +1,330 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Experience Review</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            max-width: 600px;
+            width: 100%;
+            overflow: hidden;
+        }
+
+        header {
+            background: linear-gradient(135deg, #2c3e50 0%, #3498db 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            opacity: 0.9;
+            font-size: 1.1rem;
+        }
+
+        .review-form {
+            padding: 40px;
+        }
+
+        .language-selector {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 30px;
+            justify-content: center;
+        }
+
+        .lang-btn {
+            padding: 12px 24px;
+            border: 2px solid #667eea;
+            background: white;
+            color: #667eea;
+            border-radius: 50px;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .lang-btn.active {
+            background: #667eea;
+            color: white;
+        }
+
+        .lang-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .rating {
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .rating span {
+            display: block;
+            margin-bottom: 15px;
+            font-size: 1.2rem;
+            color: #333;
+            font-weight: 500;
+        }
+
+        .stars {
+            font-size: 2.5rem;
+            color: #ffd700;
+            cursor: pointer;
+        }
+
+        .stars i {
+            margin: 0 5px;
+            transition: transform 0.2s;
+        }
+
+        .stars i:hover {
+            transform: scale(1.2);
+        }
+
+        textarea {
+            width: 100%;
+            height: 180px;
+            padding: 20px;
+            border: 2px solid #e0e0e0;
+            border-radius: 15px;
+            font-size: 1.1rem;
+            font-family: inherit;
+            margin-bottom: 30px;
+            resize: vertical;
+            transition: border-color 0.3s;
+        }
+
+        textarea:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 18px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 15px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        .message {
+            margin-top: 20px;
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+            font-size: 1.1rem;
+            display: none;
+        }
+
+        .message.success {
+            background: #d4edda;
+            color: #155724;
+            display: block;
+        }
+
+        .message.error {
+            background: #f8d7da;
+            color: #721c24;
+            display: block;
+        }
+
+        footer {
+            background: #f8f9fa;
+            padding: 20px;
+            text-align: center;
+            color: #666;
+            font-size: 0.9rem;
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-utensils"></i> Share Your Dining Experience</h1>
+            <p>Your feedback helps us improve!</p>
+        </header>
+        
+        <div class="review-form">
+            <div class="language-selector">
+                <button class="lang-btn active" data-lang="en">
+                    <i class="fas fa-globe"></i> English
+                </button>
+                <button class="lang-btn" data-lang="hi">
+                    <i class="fas fa-language"></i> हिंदी
+                </button>
+                <button class="lang-btn" data-lang="kn">
+                    <i class="fas fa-language"></i> ಕನ್ನಡ
+                </button>
+            </div>
+            
+            <div class="rating">
+                <span>Rate your experience:</span>
+                <div class="stars">
+                    <i class="far fa-star" data-rating="1"></i>
+                    <i class="far fa-star" data-rating="2"></i>
+                    <i class="far fa-star" data-rating="3"></i>
+                    <i class="far fa-star" data-rating="4"></i>
+                    <i class="far fa-star" data-rating="5"></i>
+                </div>
+            </div>
+            
+            <textarea id="reviewText" 
+                      placeholder="Share your thoughts about the food, service, and overall experience..."></textarea>
+            
+            <button id="submitBtn" class="submit-btn">
+                <i class="fas fa-paper-plane"></i> Submit Review
+            </button>
+            
+            <div id="message" class="message"></div>
+        </div>
+        
+        <footer>
+            <p>Thank you for your valuable feedback!</p>
+        </footer>
+    </div>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const langButtons = document.querySelectorAll('.lang-btn');
+            const reviewText = document.getElementById('reviewText');
+            const stars = document.querySelectorAll('.stars i');
+            let selectedRating = 0;
+            
+            // Language selection
+            langButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    langButtons.forEach(btn => btn.classList.remove('active'));
+                    this.classList.add('active');
+                    
+                    const lang = this.dataset.lang;
+                    const placeholders = {
+                        'en': 'Share your thoughts about the food, service, and overall experience...',
+                        'hi': 'भोजन, सेवा और समग्र अनुभव के बारे में अपने विचार साझा करें...',
+                        'kn': 'ಆಹಾರ, ಸೇವೆ ಮತ್ತು ಒಟ್ಟಾರೆ ಅನುಭವದ ಬಗ್ಗೆ ನಿಮ್ಮ ಆಲೋಚನೆಗಳನ್ನು ಹಂಚಿಕೊಳ್ಳಿ...'
+                    };
+                    reviewText.placeholder = placeholders[lang] || placeholders['en'];
+                });
+            });
+            
+            // Star rating
+            stars.forEach(star => {
+                star.addEventListener('click', function() {
+                    const rating = parseInt(this.dataset.rating);
+                    selectedRating = rating;
+                    
+                    stars.forEach((s, index) => {
+                        if (index < rating) {
+                            s.classList.remove('far');
+                            s.classList.add('fas');
+                        } else {
+                            s.classList.remove('fas');
+                            s.classList.add('far');
+                        }
+                    });
+                });
+            });
+            
+            // Submit review
+            document.getElementById('submitBtn').addEventListener('click', submitReview);
+            
+            async function submitReview() {
+                const activeLang = document.querySelector('.lang-btn.active').dataset.lang;
+                const review = reviewText.value.trim();
+                
+                if (!review) {
+                    showMessage('Please write a review before submitting!', 'error');
+                    return;
+                }
+                
+                if (selectedRating === 0) {
+                    showMessage('Please select a rating!', 'error');
+                    return;
+                }
+                
+                const reviewData = {
+                    text: review,
+                    language: activeLang,
+                    rating: selectedRating
+                };
+                
+                try {
+                    const response = await fetch('/api/reviews', {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json'
+                        },
+                        body: JSON.stringify(reviewData)
+                    });
+                    
+                    const data = await response.json();
+                    
+                    if (data.success) {
+                        showMessage('Thank you for your feedback! Your review has been submitted.', 'success');
+                        reviewText.value = '';
+                        
+                        // Reset stars
+                        stars.forEach(star => {
+                            star.classList.remove('fas');
+                            star.classList.add('far');
+                        });
+                        selectedRating = 0;
+                    } else {
+                        throw new Error(data.message || 'Failed to submit review');
+                    }
+                } catch (error) {
+                    console.error('Error:', error);
+                    showMessage('Oops! Something went wrong. Please try again.', 'error');
+                }
+            }
+            
+            function showMessage(text, type) {
+                const messageDiv = document.getElementById('message');
+                messageDiv.textContent = text;
+                messageDiv.className = `message ${type}`;
+                
+                setTimeout(() => {
+                    messageDiv.style.display = 'none';
+                }, 5000);
+            }
+        });
+    </script>
+</body>
+</html>

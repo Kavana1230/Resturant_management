@@ -1,0 +1,127 @@
+[
+  {
+    "_id": "101",
+    "name": "KFC City Center",
+    "location": "MG Road",
+    "city": "Mangalore",
+    "total_reviews": 45,
+    "avg_rating": 4.7,
+    "sentiment_counts": {
+      "positive": 35,
+      "neutral": 7,
+      "negative": 3
+    },
+    "nps_score": 71,
+    "waste_data": {
+      "daily_avg_waste_kg": 12.5,
+      "reduction_target": 8.0,
+      "current_month": 375,
+      "last_month": 412
+    },
+    "contact": {
+      "manager": "Rajesh Kumar",
+      "phone": "9876543210",
+      "email": "kfc.citycenter@kfc.com"
+    }
+  },
+  {
+    "_id": "102",
+    "name": "KFC Ballal",
+    "location": "Ballal Bagh",
+    "city": "Mangalore",
+    "total_reviews": 42,
+    "avg_rating": 4.6,
+    "sentiment_counts": {
+      "positive": 32,
+      "neutral": 6,
+      "negative": 4
+    },
+    "nps_score": 67,
+    "waste_data": {
+      "daily_avg_waste_kg": 10.8,
+      "reduction_target": 7.5,
+      "current_month": 324,
+      "last_month": 356
+    },
+    "contact": {
+      "manager": "Priya Sharma",
+      "phone": "9876543211",
+      "email": "kfc.ballal@kfc.com"
+    }
+  },
+  {
+    "_id": "103",
+    "name": "KFC Attavar",
+    "location": "Attavar",
+    "city": "Mangalore",
+    "total_reviews": 38,
+    "avg_rating": 4.5,
+    "sentiment_counts": {
+      "positive": 28,
+      "neutral": 7,
+      "negative": 3
+    },
+    "nps_score": 66,
+    "waste_data": {
+      "daily_avg_waste_kg": 9.2,
+      "reduction_target": 6.5,
+      "current_month": 276,
+      "last_month": 298
+    },
+    "contact": {
+      "manager": "Arun Mehta",
+      "phone": "9876543212",
+      "email": "kfc.attavar@kfc.com"
+    }
+  },
+  {
+    "_id": "104",
+    "name": "KFC Kankanady",
+    "location": "Kankanady",
+    "city": "Mangalore",
+    "total_reviews": 35,
+    "avg_rating": 4.8,
+    "sentiment_counts": {
+      "positive": 30,
+      "neutral": 4,
+      "negative": 1
+    },
+    "nps_score": 83,
+    "waste_data": {
+      "daily_avg_waste_kg": 8.5,
+      "reduction_target": 6.0,
+      "current_month": 255,
+      "last_month": 285
+    },
+    "contact": {
+      "manager": "Sneha Nair",
+      "phone": "9876543213",
+      "email": "kfc.kankanady@kfc.com"
+    }
+  },
+  {
+    "_id": "105",
+    "name": "KFC Bejai",
+    "location": "Bejai",
+    "city": "Mangalore",
+    "total_reviews": 34,
+    "avg_rating": 4.9,
+    "sentiment_counts": {
+      "positive": 31,
+      "neutral": 1,
+      "negative": 2
+    },
+    "nps_score": 85,
+    "waste_data": {
+      "daily_avg_waste_kg": 7.8,
+      "reduction_target": 5.5,
+      "current_month": 234,
+      "last_month": 248
+    },
+    "contact": {
+      "manager": "Vikram Reddy",
+      "phone": "9876543214",
+      "email": "kfc.bejai@kfc.com"
+    }
+  }
+]

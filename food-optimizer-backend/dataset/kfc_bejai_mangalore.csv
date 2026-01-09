@@ -1,0 +1,51 @@
+review_id,outlet_name,outlet_location,platform,review_text,rating,review_date,order_type
+R001,KFC,Bejai Mangalore,Google,"Food was hot and fresh, staff were polite.",4,2023-01-12,Dine-in
+R002,KFC,Bejai Mangalore,Zomato,"Delivery was quick but fries were cold.",3,2023-02-05,Delivery
+R003,KFC,Bejai Mangalore,Swiggy,"Chicken was crispy and tasty.",5,2023-03-18,Takeaway
+R004,KFC,Bejai Mangalore,Google,"Place was clean and well maintained.",4,2023-04-09,Dine-in
+R005,KFC,Bejai Mangalore,Zomato,"Packaging was not good.",3,2023-05-21,Delivery
+R006,KFC,Bejai Mangalore,Swiggy,"Late delivery and food was warm.",2,2023-06-14,Delivery
+R007,KFC,Bejai Mangalore,Google,"Friendly staff and fast service.",5,2023-07-27,Dine-in
+R008,KFC,Bejai Mangalore,Zomato,"Taste was good but quantity felt less.",3,2023-08-11,Delivery
+R009,KFC,Bejai Mangalore,Swiggy,"Best fried chicken in this area.",5,2023-09-03,Takeaway
+R010,KFC,Bejai Mangalore,Google,"Crowded during evening hours.",3,2023-10-19,Dine-in
+R011,KFC,Bejai Mangalore,Zomato,"Food arrived cold and late.",2,2023-11-08,Delivery
+R012,KFC,Bejai Mangalore,Swiggy,"Good value combo offers.",4,2023-12-22,Delivery
+R013,KFC,Bejai Mangalore,Google,"Seating arrangement could be improved.",3,2024-01-10,Dine-in
+R014,KFC,Bejai Mangalore,Zomato,"Chicken wings were very tasty.",5,2024-02-16,Delivery
+R015,KFC,Bejai Mangalore,Swiggy,"Average taste, nothing special.",3,2024-03-07,Takeaway
+R016,KFC,Bejai Mangalore,Google,"Washroom was clean.",4,2024-04-25,Dine-in
+R017,KFC,Bejai Mangalore,Zomato,"Good food but delivery delayed.",3,2024-05-13,Delivery
+R018,KFC,Bejai Mangalore,Swiggy,"Crispy strips were amazing.",5,2024-06-29,Delivery
+R019,KFC,Bejai Mangalore,Google,"Air conditioning was not working properly.",2,2024-07-15,Dine-in
+R020,KFC,Bejai Mangalore,Zomato,"Nicely packed and delivered on time.",4,2024-08-06,Delivery
+R021,KFC,Bejai Mangalore,Swiggy,"Food was oily.",2,2024-09-18,Takeaway
+R022,KFC,Bejai Mangalore,Google,"Good experience overall.",4,2024-10-02,Dine-in
+R023,KFC,Bejai Mangalore,Zomato,"Chicken bucket was fresh.",5,2024-11-21,Delivery
+R024,KFC,Bejai Mangalore,Swiggy,"Delivery partner was polite.",4,2024-12-09,Delivery
+R025,KFC,Bejai Mangalore,Google,"Music was too loud.",3,2025-01-14,Dine-in
+R026,KFC,Bejai Mangalore,Zomato,"Food quality has improved.",4,2025-02-26,Delivery
+R027,KFC,Bejai Mangalore,Swiggy,"Late night delivery was helpful.",5,2025-03-11,Delivery
+R028,KFC,Bejai Mangalore,Google,"Not enough parking space.",3,2025-04-23,Dine-in
+R029,KFC,Bejai Mangalore,Zomato,"Chicken was undercooked.",1,2025-05-08,Delivery
+R030,KFC,Bejai Mangalore,Swiggy,"Quick takeaway service.",4,2025-06-19,Takeaway
+R031,KFC,Bejai Mangalore,Google,"Staff handled crowd well.",5,2025-07-04,Dine-in
+R032,KFC,Bejai Mangalore,Zomato,"Spicy and flavorful.",4,2025-08-16,Delivery
+R033,KFC,Bejai Mangalore,Swiggy,"Burger bun was soggy.",2,2025-09-27,Delivery
+R034,KFC,Bejai Mangalore,Google,"Overall decent experience.",3,2025-10-12,Dine-in
+R035,KFC,Bejai Mangalore,Zomato,"Good offers available.",4,2025-11-30,Delivery
+R036,KFC,Bejai Mangalore,Swiggy,"Fast service and hot food.",5,2025-12-18,Takeaway
+R037,KFC,Bejai Mangalore,Google,"Could improve cleanliness.",3,2024-01-09,Dine-in
+R038,KFC,Bejai Mangalore,Zomato,"Worth the money.",4,2023-02-17,Delivery
+R039,KFC,Bejai Mangalore,Swiggy,"Chicken popcorn was fresh.",5,2024-03-05,Delivery
+R040,KFC,Bejai Mangalore,Google,"Staff were slow.",2,2025-03-22,Dine-in
+R041,KFC,Bejai Mangalore,Zomato,"Food arrived safely packed.",4,2025-04-10,Delivery
+R042,KFC,Bejai Mangalore,Swiggy,"Taste was excellent.",5,2023-04-28,Takeaway
+R043,KFC,Bejai Mangalore,Google,"Good place for quick bites.",4,2024-05-15,Dine-in
+R044,KFC,Bejai Mangalore,Zomato,"Order was missing an item.",2,2025-06-03,Delivery
+R045,KFC,Bejai Mangalore,Swiggy,"Customer support resolved issue quickly.",4,2026-06-21,Delivery
+R046,KFC,Bejai Mangalore,Google,"Nice ambiance.",4,2024-07-09,Dine-in
+R047,KFC,Bejai Mangalore,Zomato,"Food quality was consistent.",5,2023-07-26,Delivery
+R048,KFC,Bejai Mangalore,Swiggy,"Too much waiting time.",2,2025-08-13,Takeaway
+R049,KFC,Bejai Mangalore,Google,"Good for family dining.",4,2024-09-01,Dine-in
+R050,KFC,Bejai Mangalore,Zomato,"Satisfied with the service.",4,2025-09-19,Delivery

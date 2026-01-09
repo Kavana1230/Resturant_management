@@ -1,0 +1,4 @@
+{"timestamp":"2025-12-24T10:30:17.396Z","event":"SERVER_SHUTDOWN","details":{"reason":"SIGINT","timestamp":"2025-12-24T10:30:17.396Z"},"severity":"LOW"}
+{"timestamp":"2025-12-24T10:34:45.448Z","event":"SERVER_SHUTDOWN","details":{"reason":"SIGINT","timestamp":"2025-12-24T10:34:45.448Z"},"severity":"LOW"}
+{"timestamp":"2025-12-24T10:35:55.192Z","event":"SERVER_SHUTDOWN","details":{"reason":"SIGINT","timestamp":"2025-12-24T10:35:55.191Z"},"severity":"LOW"}
+{"timestamp":"2025-12-24T10:37:03.666Z","event":"SERVER_SHUTDOWN","details":{"reason":"SIGINT","timestamp":"2025-12-24T10:37:03.666Z"},"severity":"LOW"}

@@ -1,0 +1,212 @@
+[
+  {
+    "_id": "1",
+    "customer_name": "Rahul Sharma",
+    "restaurant_id": "101",
+    "restaurant_name": "KFC City Center",
+    "rating": 5,
+    "comment": "Best chicken ever! The zinger burger was perfectly crispy and the service was super fast. Will definitely come back!",
+    "sentiment": "positive",
+    "keywords": ["chicken", "crispy", "burger", "fast", "zinger"],
+    "aspect_scores": {
+      "food_quality": 5,
+      "service": 5,
+      "cleanliness": 4,
+      "value": 5
+    },
+    "timestamp": "2024-05-15T14:30:00Z",
+    "location": "MG Road, Mangalore",
+    "food_items": ["Zinger Burger", "French Fries", "Coke"],
+    "waste_reported": 0.2,
+    "order_value": 450
+  },
+  {
+    "_id": "2",
+    "customer_name": "Priya Patel",
+    "restaurant_id": "101",
+    "restaurant_name": "KFC City Center",
+    "rating": 4,
+    "comment": "Good food but service was slow during peak hours. Had to wait 20 minutes for my order.",
+    "sentiment": "neutral",
+    "keywords": ["slow", "peak", "waiting", "busy"],
+    "aspect_scores": {
+      "food_quality": 4,
+      "service": 2,
+      "cleanliness": 4,
+      "value": 3
+    },
+    "timestamp": "2024-05-14T19:15:00Z",
+    "location": "MG Road, Mangalore",
+    "food_items": ["Chicken Bucket", "Coleslaw"],
+    "waste_reported": 0.5,
+    "order_value": 650
+  },
+  {
+    "_id": "3",
+    "customer_name": "Arun Kumar",
+    "restaurant_id": "102",
+    "restaurant_name": "KFC Ballal",
+    "rating": 5,
+    "comment": "Always fresh and tasty! This is my favorite KFC in Mangalore. Staff is very friendly.",
+    "sentiment": "positive",
+    "keywords": ["fresh", "tasty", "friendly", "favorite"],
+    "aspect_scores": {
+      "food_quality": 5,
+      "service": 5,
+      "cleanliness": 5,
+      "value": 5
+    },
+    "timestamp": "2024-05-13T12:45:00Z",
+    "location": "Ballal Bagh, Mangalore",
+    "food_items": ["Popcorn Chicken", "Mashed Potato"],
+    "waste_reported": 0.1,
+    "order_value": 320
+  },
+  {
+    "_id": "4",
+    "customer_name": "Meera Nair",
+    "restaurant_id": "103",
+    "restaurant_name": "KFC Attavar",
+    "rating": 3,
+    "comment": "Average experience. The restaurant was not clean enough and tables were dirty. Food was okay.",
+    "sentiment": "negative",
+    "keywords": ["dirty", "average", "cleanliness"],
+    "aspect_scores": {
+      "food_quality": 3,
+      "service": 3,
+      "cleanliness": 1,
+      "value": 3
+    },
+    "timestamp": "2024-05-12T18:30:00Z",
+    "location": "Attavar, Mangalore",
+    "food_items": ["Chicken Wings", "Brownie"],
+    "waste_reported": 0.8,
+    "order_value": 280
+  },
+  {
+    "_id": "5",
+    "customer_name": "Vikram Singh",
+    "restaurant_id": "102",
+    "restaurant_name": "KFC Ballal",
+    "rating": 2,
+    "comment": "Cold food and poor service. Chicken was not fresh, seemed like it was kept for long time.",
+    "sentiment": "negative",
+    "keywords": ["cold", "poor", "fresh", "old"],
+    "aspect_scores": {
+      "food_quality": 1,
+      "service": 2,
+      "cleanliness": 4,
+      "value": 2
+    },
+    "timestamp": "2024-05-11T20:00:00Z",
+    "location": "Ballal Bagh, Mangalore",
+    "food_items": ["Chicken Strips", "Rice Meal"],
+    "waste_reported": 0.9,
+    "order_value": 380
+  },
+  {
+    "_id": "6",
+    "customer_name": "Anjali Reddy",
+    "restaurant_id": "104",
+    "restaurant_name": "KFC Kankanady",
+    "rating": 5,
+    "comment": "Excellent staff and amazing burgers! Very hygienic and well maintained restaurant.",
+    "sentiment": "positive",
+    "keywords": ["excellent", "amazing", "hygienic", "staff"],
+    "aspect_scores": {
+      "food_quality": 5,
+      "service": 5,
+      "cleanliness": 5,
+      "value": 4
+    },
+    "timestamp": "2024-05-10T13:15:00Z",
+    "location": "Kankanady, Mangalore",
+    "food_items": ["Chicken Burger", "Cold Coffee"],
+    "waste_reported": 0.1,
+    "order_value": 250
+  },
+  {
+    "_id": "7",
+    "customer_name": "Rohan Mehta",
+    "restaurant_id": "105",
+    "restaurant_name": "KFC Bejai",
+    "rating": 4,
+    "comment": "Good value for money. The chicken bucket was sufficient for 3 people.",
+    "sentiment": "positive",
+    "keywords": ["value", "money", "sufficient"],
+    "aspect_scores": {
+      "food_quality": 4,
+      "service": 4,
+      "cleanliness": 4,
+      "value": 5
+    },
+    "timestamp": "2024-05-09T19:45:00Z",
+    "location": "Bejai, Mangalore",
+    "food_items": ["Chicken Bucket", "Pepsi"],
+    "waste_reported": 0.3,
+    "order_value": 750
+  },
+  {
+    "_id": "8",
+    "customer_name": "Sneha Joshi",
+    "restaurant_id": "101",
+    "restaurant_name": "KFC City Center",
+    "rating": 3,
+    "comment": "Too crowded on weekends. Couldn't find seating. Food quality was good though.",
+    "sentiment": "neutral",
+    "keywords": ["crowded", "weekend", "seating", "busy"],
+    "aspect_scores": {
+      "food_quality": 4,
+      "service": 3,
+      "cleanliness": 3,
+      "value": 3
+    },
+    "timestamp": "2024-05-08T20:30:00Z",
+    "location": "MG Road, Mangalore",
+    "food_items": ["Popcorn Chicken", "Fanta"],
+    "waste_reported": 0.4,
+    "order_value": 220
+  },
+  {
+    "_id": "9",
+    "customer_name": "Karan Malhotra",
+    "restaurant_id": "103",
+    "restaurant_name": "KFC Attavar",
+    "rating": 5,
+    "comment": "Best KFC in Mangalore! Their spicy chicken is just perfect. Always consistent quality.",
+    "sentiment": "positive",
+    "keywords": ["best", "spicy", "perfect", "consistent"],
+    "aspect_scores": {
+      "food_quality": 5,
+      "service": 4,
+      "cleanliness": 4,
+      "value": 5
+    },
+    "timestamp": "2024-05-07T12:00:00Z",
+    "location": "Attavar, Mangalore",
+    "food_items": ["Spicy Chicken", "Coleslaw"],
+    "waste_reported": 0.2,
+    "order_value": 350
+  },
+  {
+    "_id": "10",
+    "customer_name": "Divya Rao",
+    "restaurant_id": "102",
+    "restaurant_name": "KFC Ballal",
+    "rating": 4,
+    "comment": "Love the zinger burger! Always fresh and hot. Parking is an issue though.",
+    "sentiment": "positive",
+    "keywords": ["zinger", "burger", "fresh", "hot", "parking"],
+    "aspect_scores": {
+      "food_quality": 5,
+      "service": 4,
+      "cleanliness": 4,
+      "value": 4
+    },
+    "timestamp": "2024-05-06T18:15:00Z",
+    "location": "Ballal Bagh, Mangalore",
+    "food_items": ["Zinger Burger", "French Fries"],
+    "waste_reported": 0.1,
+    "order_value": 280
+  }
+]
